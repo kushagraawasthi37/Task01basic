@@ -1,0 +1,137 @@
+.montserrat-header {
+
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #F4F7FA;
+    color: #232B3A;
+    font-family: "Montserrat", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h2 {
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+
+.header {
+    color: white;
+    background-color: #232B3A;
+    text-align: center;
+    width: 100%;
+}
+
+#header-para {
+    margin-top: 10px;
+    padding-bottom: 50px;
+    font-style: italic;
+}
+
+#header-h1 {
+    padding-top: 20px;
+}
+
+.content-section {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content {
+    justify-content: center;
+    width: 85%;
+    text-align: center;
+}
+
+.about {
+    background-color: #FFFFFF;
+    color: #232B3A;
+    border-radius: 5px;
+    margin: 25px;
+    padding: 15px 5px;
+}
+
+.education-section {
+    background-color: #E6F2FB;
+    border-radius: 5px;
+    margin: 25px;
+}
+
+.innerInfo {
+    width: 80%;
+    padding: 10px;
+    margin: 5px;
+    background-color: white;
+    border-radius: 4px;
+}
+
+.innerInfoDisplay {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-weight: 300;
+}
+
+.skill-section {
+    background-color: #F9F1C6;
+    border-radius: 5px;
+    margin: 25px;
+    font-weight: bold;
+}
+
+.smallsection {
+    width: 70%;
+}
+
+
+.project-section {
+    background-color: #eae6fa;
+    border-radius: 5px;
+    margin: 25px;
+    font-style: italic;
+}
+
+.project {
+    width: 80%;
+    padding: 10px;
+    margin: 5px;
+    background-color: white;
+    border-radius: 4px;
+    font-style: italic;
+}
+
+
+.contactMe-section {
+    background-color: #d8fae6;
+    border-radius: 5px;
+    margin: 25px;
+}
+
+.footer {
+    background-color: #232B3A;
+    color: white;
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+}
